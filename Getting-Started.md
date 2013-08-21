@@ -20,7 +20,7 @@ Install-Package HangFire
 --------------
 Фоновая задача описывается с помощью пользовательского класса, унаследованного от `HangFire.Worker`:
 
-```cs
+```csharp
 public class ConsoleWorker : HangFire.Worker
 {
   public override void Perform()
@@ -31,6 +31,6 @@ public class ConsoleWorker : HangFire.Worker
 ```
 
 С помощью статических методов класса `Perform` можно добавить новую задачу в очередь:
-```cs
+```csharp
 Perform.Async<ConsoleWorker>(new { Person = "world" });
 ```
