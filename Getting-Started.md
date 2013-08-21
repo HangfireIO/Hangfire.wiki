@@ -23,10 +23,10 @@ Install-Package HangFire
 ```csharp
 public class ConsoleWorker : HangFire.Worker
 {
-  public override void Perform()
-  {
-    Console.WriteLine(String.Format("Hello, {0}!", Args["Person"]));
-  }
+    public override void Perform()
+    {
+        Console.WriteLine(String.Format("Hello, {0}!", Args["Person"]));
+    }
 }
 ```
 
