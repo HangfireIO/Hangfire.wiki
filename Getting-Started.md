@@ -25,12 +25,12 @@ public class ConsoleWorker : HangFire.Worker
 {
   public override void Perform()
   {
-    Console.WriteLine("Hello, world!");
+    Console.WriteLine(String.Format("Hello, {0}!", Args["Person"]));
   }
 }
 ```
 
 С помощью статических методов класса `Perform` можно добавить новую задачу в очередь:
 ```cs
-Perform.Async<ConsoleWorker>();
+Perform.Async<ConsoleWorker>(new { Person = "world" });
 ```
