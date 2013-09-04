@@ -1,7 +1,10 @@
-HangFire - это библиотека, предназначенная для работы с фоновыми заданиями в приложениях ASP.NET. Включает в себя веб-интерфейс для отслеживания статистики и использует Redis для организации очередей и хранения статистики по заданиям.
+HangFire provides you the way to define background jobs, enqueue them and process them in parallel. It consists of three parts, Client → Queue ← Server: client adds the new job to the queue, server fetches it from the queue and performs needed operations.
+
+HangFire uses [Redis](http://redis.io) to organize queues and store it's data.
 
 **Some highlights**
 * Simple API for defining new workers and enqueuing a job.
+* Durable queues: no jobs will be dropped.
 * Different hosts are supported: ASP.NET, Windows Service, Console, Bookshelf.
 * You can run as many servers as you want, they will run in parallel.
 * Web interface to see what's going on.
