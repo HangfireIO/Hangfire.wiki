@@ -6,6 +6,7 @@ HangFire - это библиотека, предназначенная для р
 * You can run as many servers as you want, they will run in parallel.
 * Web interface to see what's going on.
 * Constant time to work. Queue size doesn't matter. Amount of servers doesn't matter too.
+* Multiple queues support.
 * Delayed (not recurring) jobs.
 
 Installation
