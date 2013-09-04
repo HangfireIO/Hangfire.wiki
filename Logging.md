@@ -2,7 +2,7 @@ If you want to know, what is going on in your HangFire installation, you should 
 
 The most annoying step is to set up the logging library itself. When you are done with it, all that you need is to do the following simple steps.
 
-First, install the needed package. For example, NLog adapter:
+First, install the needed package through NuGet Package Manager Console. For example, NLog adapter:
 ```
 Install-Package ServiceStack.Logging.NLog
 ```
