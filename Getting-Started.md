@@ -45,7 +45,7 @@ public class ConsoleWorker : HangFire.Worker
 }
 ```
 
-С помощью статических методов класса `Perform` можно добавить новую задачу в очередь:
+С помощью статических методов класса `HangFireClient` можно добавить новую задачу в очередь:
 ```csharp
-Perform.Async<ConsoleWorker>(new { Person = "world" });
+HangFireClient.PerformAsync<ConsoleWorker>(new { Person = "world" });
 ```
