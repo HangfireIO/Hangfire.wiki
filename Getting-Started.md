@@ -1,4 +1,4 @@
-HangFire provides you the way to define background jobs, enqueue them and process them in parallel. It consists of three parts, `Client → Queue ← Server`: client adds the new job to the queue, server fetches it from the queue and performs needed operations.
+HangFire provides ASP.NET application with the way to define background jobs, enqueue them and process them in parallel. It consists of three parts, `Client → Queue ← Server`: client adds the new job to the queue, server fetches it from the queue and performs needed operations.
 
 HangFire uses [Redis](http://redis.io) to organize queues and store it's data.
 
