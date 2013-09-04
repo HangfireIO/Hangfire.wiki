@@ -34,7 +34,7 @@ Just after you installed the HangFire package, you'll see the `App_Start\HangFir
 Usage
 -------
 
-
+You can start from defining the new worker.
 
 ```csharp
 public class ConsoleWorker : HangFire.Worker
@@ -46,7 +46,7 @@ public class ConsoleWorker : HangFire.Worker
 }
 ```
 
-С помощью статических методов класса `HangFireClient` можно добавить новую задачу в очередь:
+To add a job to the queue, just call:
 ```csharp
 HangFireClient.PerformAsync<ConsoleWorker>(new { Person = "world" });
 ```
