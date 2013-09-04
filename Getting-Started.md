@@ -10,30 +10,28 @@ HangFire - это библиотека, предназначенная для р
 * Константное время работы как с очередью, так и с хранилищем.
 * Отложенные на некоторое время задания.
 
-Установка
-----------
-Устанавливаем библиотеку HangFire с помощью NuGet Package Manager Console.
+Installation
+------------
+
+Install the [HangFire](http://www.nuget.org/packages/HangFire) NuGet package using Package Manager Console window:
 ```
 Install-Package HangFire
 ```
 
-Для функционирования HangFire также нужно установить Redis. На странице http://redis.io/download перечислены основные варианты его установки. Официально поддерживаемые и стабильные версии представлены только для Linux-систем. Однако последние тестирования Redis под Windows дали положительные отзывы и о работе в Windows.
+Then, you need to install Redis. If you have one installed, just skip to the next section. 
 
-Для 64-битных систем:
+For development purposes, all you need is to install the Redis either using NuGet. There are two packages, [Redis-32](http://www.nuget.org/packages/Redis-32/) and [Redis-64](http://www.nuget.org/packages/Redis-64/). You should choose the needed one and install it:
+
 ```
 Install-Package Redis-64
 ```
 
-Если же у вас 32-битная система:
-```
-Install-Package Redis-32
-```
+For production use, read Redis Installation chapter in the wiki.
+
+Usage
+-------
 
 
-
-Использование
---------------
-Фоновая задача описывается с помощью пользовательского класса, унаследованного от `HangFire.Worker`:
 
 ```csharp
 public class ConsoleWorker : HangFire.Worker
