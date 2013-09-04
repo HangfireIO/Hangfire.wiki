@@ -5,7 +5,7 @@ HangFire uses [Redis](http://redis.io) to organize queues and store it's data.
 **Some highlights**
 * Simple API for defining new workers and enqueuing a job.
 * Durable queues: no jobs will be dropped.
-* Different hosts are supported: ASP.NET, Windows Service, Console, Bookshelf.
+* Different hosts are supported: ASP.NET, Windows Service, Console, Topshelf.
 * You can run as many servers as you want, they will run in parallel.
 * Web interface to see what's going on.
 * Constant time to work. Queue size doesn't matter. Amount of servers doesn't matter too.
