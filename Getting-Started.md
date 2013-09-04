@@ -1,14 +1,11 @@
 HangFire - это библиотека, предназначенная для работы с фоновыми заданиями в приложениях ASP.NET. Включает в себя веб-интерфейс для отслеживания статистики и использует Redis для организации очередей и хранения статистики по заданиям.
 
-**Особенности HangFire**
-* Простое API для описания фоновых задач и постановки их в очередь.
-* Возможность работы с несколькими очередями.
-* Обработка и логирование ошибок, возникающих во время обработки заданий.
-* Веб-интерфейс для мониторинга состояния системы и отображения статистики.
-* Возможность обработки заданий как внутри приложения ASP.NET, так и вне его.
-* Возможность запуска обработчиков одновременно на нескольких серверах.
-* Константное время работы как с очередью, так и с хранилищем.
-* Отложенные на некоторое время задания.
+**Some highlights**
+* Simple API for defining new workers and enqueuing a job.
+* Different hosts are supported: ASP.NET, Windows Service, Console, Bookshelf.
+* You can run as many servers as you want, they will run in parallel.
+* Web interface to see what's going on.
+* Delayed (not recurring) jobs.
 
 Installation
 ------------
@@ -27,6 +24,12 @@ Install-Package Redis-64
 ```
 
 For production use, read Redis Installation chapter in the wiki.
+
+Configuration
+--------------
+
+Just after you installed the HangFire package, you'll see the `App_Start\HangFireConfig.cs` file:
+
 
 Usage
 -------
