@@ -5,6 +5,7 @@ HangFire - это библиотека, предназначенная для р
 * Different hosts are supported: ASP.NET, Windows Service, Console, Bookshelf.
 * You can run as many servers as you want, they will run in parallel.
 * Web interface to see what's going on.
+* Constant time to work. Queue size doesn't matter. Amount of servers doesn't matter too.
 * Delayed (not recurring) jobs.
 
 Installation
