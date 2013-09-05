@@ -84,6 +84,8 @@ public class SomeJob
 }
 ```
 
+TODO: MVC DependencyResolver
+
 Defining Parameters
 --------------------
 
