@@ -59,6 +59,8 @@ public class AutofacJobActivator : HangFireJobActivator
 }
 ```
 
+> When activator throws exception or returns the null value instead of the instance of a job, the job will be moved to the Failed Queue. And you could retry to perform it later.
+
 And you need to plug in this activator to all of the server instances:
 ```csharp
 _server = new HangFireAspNetServer { JobActivator = new AutofacJobActivator() };
