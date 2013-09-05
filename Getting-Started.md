@@ -39,19 +39,6 @@ Configuration
 
 Just after you installed the package, the file `App_Start\HangFireConfig.cs` is added into your project. It contains instructions to automatically start and stop ASP.NET version of the HangFire server via WebActivatorEx's library `PostApplicationStartMethod` and `ApplicationShutdownMethod` attributes.
 
-### HangFire Server configuration
-
-In the file `HangFireConfig.cs` you can change the default server settings:
-
-```csharp
-_server = new HangFireAspNetServer
-{
-    ServerName = Environment.MachineName,
-    QueueName = "default",
-    Concurrency = Environment.ProcessorCount * 2
-};
-```
-
 ### Redis connection configuration
 
 By default, HangFire assumes that Redis is installed on localhost:6379 (it's default configuration). But you can change it through the `HangFireConfiguration` class:
@@ -64,6 +51,19 @@ HangFireConfiguration.Configure(x =>
     x.RedisDb   = 0;
     x.RedisPassword = null;
 });
+```
+
+### HangFire Server configuration
+
+In the file `HangFireConfig.cs` you can change the default server settings:
+
+```csharp
+_server = new HangFireAspNetServer
+{
+    ServerName = Environment.MachineName,
+    QueueName = "default",
+    Concurrency = Environment.ProcessorCount * 2
+};
 ```
 
 ### HangFire Monitor Configuration
