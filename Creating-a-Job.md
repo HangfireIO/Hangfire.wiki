@@ -87,4 +87,4 @@ public class SomeJob
 Defining Parameters
 --------------------
 
-But wait! How can I pass parameters? 
+But wait! How can we pass parameters? 
