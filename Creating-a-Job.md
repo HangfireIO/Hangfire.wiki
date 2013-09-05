@@ -19,6 +19,8 @@ But this is all you need to define a basic Job. You can now push it to the **Job
 HangFireClient.PerformAsync<SomeJob>();
 ```
 
+When the Server starts to process a job, it will call the `Perform` method using the .NET's Reflection API. 
+
 > If specified in the `PerformAsync` method job class doesn't have the `Perform` method by misfortune or disaster, you learn about it only during its execution on a *Server*. But nothing bad will happen, and it will just be moved to the *Failed Queue* with possibility to retry it later.
 
 In the real world usage, the things can be more complicated. Let's start with constructor.
@@ -85,4 +87,4 @@ public class SomeJob
 Defining Parameters
 --------------------
 
-But wait! 
+But wait! How can I pass parameters? 
