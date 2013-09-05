@@ -9,7 +9,7 @@ public class SomeJob
 }
 ```
 
-You may have noticed that the name of the class ends with *Job*. Although this suffix doesn't have any semantic meaning, it is better to follow this convention. *NOTE: In the future I would like to add T4 templates to generate simplified methods to add a job to the queue, and I think it will use this convention.*
+You may have noticed that the name of the class ends with *Job*. Although this suffix doesn't have any semantic meaning, it is better to follow this convention. *NOTE: In the future I would like to add T4 templates to generate simplified methods to add a job to the queue, and I think it would use this convention to scan all job classes.*
 
 But this is all you need to define a basic Job. You can now push it to the **Job Queue**.
 
