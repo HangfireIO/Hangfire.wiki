@@ -49,9 +49,9 @@ And everything will be fine: the constructor will be called during the Job activ
 
 > When default or custom activator throws an exception or returns the null value instead of the instance of a Job class, the job will be moved to the Failed Queue. And you could retry to perform it later.
 
-But how can we pass different dependencies, such as database connections or application services, in my Job class? Of course, we can use static factories or something like that, but there is a better way, especially if you use IoC Containers (Autofac, Ninject, etc.).
+But how can we pass different dependencies, such as database connections or application services, in our Job classes? Of course, we can use static factories or something like that, but there is a better way, especially if you use IoC Containers (Autofac, Ninject, etc.).
 
-As I have said, the job activation process is handled by an instance of the `HangFireJobActivator` class. To modify this process, you can create the derived class and override the method `ActivateJob`. For example, if you are using Autofac IoC Container, your code will look like this:
+To modify the job activation process, you can create a custom class, derive it from the `HangFireJobActivator` class and override the method `ActivateJob`. For example, if you are using Autofac IoC Container, your code will look like this:
 
 ```csharp
 public class AutofacJobActivator : HangFireJobActivator
