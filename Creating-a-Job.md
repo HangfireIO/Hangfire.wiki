@@ -58,3 +58,24 @@ public class AutofacJobActivator : HangFireJobActivator
     }
 }
 ```
+
+And you need to plug in this activator to all of the server instances:
+```csharp
+_server = new HangFireAspNetServer { JobActivator = new AutofacJobActivator() };
+```
+
+And now you can inject all the needed dependencies through the constructor:
+```csharp
+public class SomeJob
+{
+    public SomeJob(DbContext context)
+    {
+        // Initialization logic
+    }
+
+    public void Perform()
+    {
+        // Database logic
+    }
+}
+```
