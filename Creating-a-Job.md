@@ -19,7 +19,7 @@ HangFireClient.PerformAsync<SomeJob>();
 
 But in the real world usage, the things can be more complicated. Let's start with constructor.
 
-Defining the constructor
+Defining the Constructor
 ---------------------------
 
 With the default HangFire configuration you can define *default* constructor and place initialization logic into it:
