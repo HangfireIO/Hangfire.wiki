@@ -43,9 +43,9 @@ public class SomeJob
 }
 ```
 
-And everything will be fine: the constructor will be called during the Job activation process on a **Server**. This Job activation process is performed by an instance of the `HangFireJobActivator` class. It's default implementation uses `Activator.CreateInstance(Type type)` method to create an instance of a Job. Therefore you  can have **only default constructors** with default HangFire configuration. Otherwise it will throw an exception.
+And everything will be fine: the constructor will be called during the Job activation process on a **Server**. This Job activation process is performed by an instance of the `HangFireJobActivator` class. It's default implementation uses `Activator.CreateInstance(Type type)` method to create an instance of a Job. Therefore you  can have **only default constructors** with default HangFire configuration. Otherwise the activator will throw an exception.
 
-> When activator throws an exception or returns the null value instead of the instance of a job, the job will be moved to the Failed Queue. And you could retry to perform it later.
+> When default or custom activator throws an exception or returns the null value instead of the instance of a Job class, the job will be moved to the Failed Queue. And you could retry to perform it later.
 
 But how can we pass different dependencies, such as database connections or application services, in my Job class? Of course, we can use static factories or something like that, but there is a better way, especially if you use IoC Containers (Autofac, Ninject, etc.).
 
@@ -81,3 +81,8 @@ public class SomeJob
     }
 }
 ```
+
+Defining Parameters
+--------------------
+
+But wait! 
