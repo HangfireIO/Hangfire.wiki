@@ -87,10 +87,10 @@ It also automatically updates your `web.config` file to add following lines of c
 Usage
 -------
 
-You can start from defining the new worker.
+Background jobs are handled by the subclasses of the `BackgroundJob` class. It provides the virtual method `Perform`, that you should override.
 
 ```csharp
-public class ConsoleWorker : HangFire.Worker
+public class ConsoleJob : BackgroundJob
 {
     public override void Perform()
     {
@@ -101,5 +101,5 @@ public class ConsoleWorker : HangFire.Worker
 
 To add a job to the queue, just call:
 ```csharp
-HangFireClient.PerformAsync<ConsoleWorker>(new { Person = "world" });
+HangFireClient.PerformAsync<ConsoleJob>(new { Person = "world" });
 ```
