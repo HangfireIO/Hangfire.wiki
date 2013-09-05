@@ -22,7 +22,7 @@ The arguments you pass to `PerformAsync` **must** be composed of simple JSON dat
 `Idempotency` means that your worker will safely process the same job twice.  For instance, with the error retry functionality, your job might be half-processed, throw an error, and then be re-processed over and over until it successfully completes.  Let's say you have a worker which voids a credit card transaction and emails the user to let them know the charge has been refunded:
 
 ```csharp
-public override void Perform()
+public void Perform()
 {
     var charge = _db.CardCharges.Single(x => x.Id == Args["CardChargeId"]);
     charge.VoidTransaction();
