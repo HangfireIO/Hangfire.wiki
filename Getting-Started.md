@@ -137,6 +137,8 @@ Usage
 
 HangFire uses convention over configuration strategy, and you can make almost any class to be a background job: you should only defined `Perform` method.
 
+You can specify any number of parameters for this method. They must have corresponding `TypeConverter` to and from `String`. Some of the parameters can have default values.
+
 ```csharp
 public class ConsoleJob
 {
@@ -151,5 +153,7 @@ To add a job to the queue, just call:
 ```csharp
 HangFireClient.PerformAsync<ConsoleJob>(new { Person = "world" });
 ```
+
+Parameter names are case-insensitive.
 
 And the job will be processed by one of the workers on on of the servers.
