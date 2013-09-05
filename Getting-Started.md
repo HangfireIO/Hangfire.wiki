@@ -135,14 +135,14 @@ LogManager.LogFactory = new NLogFactory();
 Usage
 -------
 
-Background jobs are handled by the subclasses of the `BackgroundJob` class. It provides the virtual method `Perform`, that you should override.
+HangFire uses convention over configuration strategy, and you can make almost any class to be a background job: you should only defined `Perform` method.
 
 ```csharp
-public class ConsoleJob : BackgroundJob
+public class ConsoleJob
 {
-    public override void Perform()
+    public void Perform(string person)
     {
-        Console.WriteLine(String.Format("Hello, {0}!", Args["Person"]));
+        Console.WriteLine(String.Format("Hello, {0}!", person));
     }
 }
 ```
