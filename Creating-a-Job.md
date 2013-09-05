@@ -1,4 +1,4 @@
-HangFire prefers convention over configuration, and every public class that has the void method `Perform` could be a *Job*. Let's try to define it:
+HangFire prefers convention over configuration, and every public class that has the void method `Perform` could be a *Job*. No interfaces or base classes required. Let's try to define it:
 
 ```csharp
 public class SomeJob
@@ -16,3 +16,8 @@ But this is all you need to define a basic Job. You can now push it to the Job Q
 ```csharp
 HangFireClient.PerformAsync<SomeJob>();
 ```
+
+But in the real world usage, the things can be more complicated. Let's start with constructor.
+
+Defining Job's constructor
+---------------------------
