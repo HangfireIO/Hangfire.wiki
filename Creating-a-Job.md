@@ -1,4 +1,4 @@
-HangFire prefers convention over configuration, and every public class that has the void method `Perform` could be a **Job**. No interfaces or base classes required. Let's try to define it:
+HangFire prefers convention over configuration, and every public class that has the void method `Perform` could be a **Job**. No interfaces or base classes required, although you can use your own. Let's try to define the Job:
 
 ```csharp
 public class SomeJob
