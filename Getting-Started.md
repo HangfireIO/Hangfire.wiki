@@ -62,7 +62,7 @@ _server = new HangFireAspNetServer
 {
     ServerName = Environment.MachineName,
     QueueName = "default",
-    Concurrency = Environment.ProcessorCount * 2
+    Concurrency = Environment.ProcessorCount * 2,
 };
 ```
 
@@ -84,6 +84,52 @@ It also automatically updates your `web.config` file to add following lines of c
 </configuration>
 ```
 
+### Logging 
+
+If you want to know, what is going on in your HangFire installation, you should turn on the logging. HangFire uses dependency-free logger implementation provided by [ServiceStack.Logging](https://github.com/ServiceStack/ServiceStack.Logging) library. And it, in turn, allows you to plug the logging library you want through different adapters, including [NLog](http://nlog-project.org), [log4net](http://logging.apache.org/log4net/) and other adapters. So, please refer to its [documentation](https://github.com/ServiceStack/ServiceStack.Logging).
+
+The most annoying step is to set up the logging library itself. When you are done with it, all that you need is to do the following simple steps.
+
+First, install the needed package through NuGet Package Manager Console. For example, NLog adapter:
+```
+Install-Package ServiceStack.Logging.NLog
+```
+
+Second, initialize the logging factory:
+```csharp
+// Somewhere in your initialization logic (global.asax.cs?)
+LogManager.LogFactory = new NLogFactory();
+```
+
+### Dependency injection
+
+Job class is instantinated by an instance of the `HangFireJobActivator` class that is specified for the server. This default implementation uses `Activator.CreateInstance(Type type)` method to create the worker. This is why it does not support the cases in which you define non-default constructor.
+
+However, you should be able to use your model classes in your jobs. Of course, you can use different static factories, but there is a more simple way. You can define custom constructors, and need only to create subclass of `HangFireJobActivator` and override it's `ActivateJob(Type type)` method:
+
+```csharp
+public class AutofacJobActivator : HangFireJobActivator
+{
+    private ILifetimeScope _lifetimeScope;
+
+    public AutofacJobActivator(ILifetimeScope lifetimeScope)
+    {
+        _lifetimeScope = lifetimeScope;
+    }
+
+    public override HangFireJob ActivateJob(Type jobType)
+    {
+        return _lifetimeScope.Resolve<HangFireJob>(jobType);
+    }
+}
+
+// In your initialization code:
+_server = new HangFireAspNetServer
+{
+    JobActivator = new AutofacJobActivator(lifetimeScope)
+}
+```
+
 Usage
 -------
 
@@ -103,3 +149,5 @@ To add a job to the queue, just call:
 ```csharp
 HangFireClient.PerformAsync<ConsoleJob>(new { Person = "world" });
 ```
+
+And the job will be processed by one of the workers on on of the servers.
