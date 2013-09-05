@@ -34,7 +34,7 @@ What happens when the email fails to render due to a bug?  Will the `VoidTransac
 
 ### 3. Embrace Concurrency
 
-HangFire is designed for parallel execution so design your jobs so you can run lots of them parallel.  HangFire has basic features for tuning concurrency (e.g. targeting a sidekiq process at a queue with a defined number of workers) but your system architecture is much simpler if you don't have such specialization.
+HangFire is designed for parallel execution so design your jobs so you can run lots of them parallel.  HangFire has basic features for tuning concurrency (e.g. targeting a HangFire Server at a queue with a defined number of workers) but your system architecture is much simpler if you don't have such specialization.
 
 HangFire will not provide features which hack around a lack of concurrency in your jobs.
 
