@@ -9,15 +9,19 @@ public class SomeJob
 }
 ```
 
-You may have noticed that the name of the class ends with *Job*. Although this suffix doesn't have any semantic meaning, it is better to follow this convention. *NOTE: In the future I would like to add T4 templates to generate simplified methods to add a job to the queue, and I think it would use this convention to scan all job classes.*
+You may have noticed that the name of the class ends with *Job*. Although this suffix doesn't have any semantic meaning, it is better to follow this convention. 
 
-But this is all you need to define a basic Job. You can now push it to the **Job Queue**.
+> NOTE: In the future I would like to add T4 templates to generate simplified methods to add a job to the queue, and I think it would use this convention to scan all job classes.
+
+But this is all you need to define a basic Job. You can now push it to the **Job Queue** as described below.
 
 ```csharp
 HangFireClient.PerformAsync<SomeJob>();
 ```
 
-But in the real world usage, the things can be more complicated. Let's start with constructor.
+> If specified in the `PerformAsync` method job class doesn't have the `Perform` method by misfortune or disaster, you learn about it only during its execution on a *Server*. But nothing bad will happen, and it will just be moved to the *Failed Queue* with possibility to retry it later.
+
+In the real world usage, the things can be more complicated. Let's start with constructor.
 
 Defining the Constructor
 ---------------------------
@@ -43,3 +47,14 @@ And everything will be fine: the constructor will be called during the Job activ
 
 But how can we pass different dependencies, such as database connections or application services, in my Job class? Of course, we can use static factories or something like that, but there is a better way, especially if you use IoC Containers (Autofac, Ninject, etc.).
 
+As I have said, the job activation process is handled by an instance of the `HangFireJobActivator` class. To modify this process, you can create the derived class and override the method `ActivateJob`. For example, if you are using Autofac IoC Container, your code will look like this:
+
+```csharp
+public class AutofacJobActivator : HangFireJobActivator
+{
+    public override object ActivateJob(Type jobType)
+    {
+        return GlobalLifetimeScope.Resolve(jobType);
+    }
+}
+```
