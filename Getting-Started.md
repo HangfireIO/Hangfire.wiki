@@ -37,8 +37,23 @@ For production use, read Redis Installation chapter in the wiki.
 Configuration
 --------------
 
-Just after you installed the HangFire package, you'll see the `App_Start\HangFireConfig.cs` file:
+Just after you installed the package, the file `App_Start\HangFireConfig.cs` is added into your project. It contains instructions to automatically start and stop ASP.NET version of the HangFire server via WebActivatorEx's library `PostApplicationStartMethod` and `ApplicationShutdownMethod` attributes.
 
+It also automatically updates your `web.config` file to add following lines of code:
+```csharp
+<configuration>
+  <system.web>
+    <httpHandlers>
+      <add verb="*" path="hangfire.axd" type="HangFire.Web.HangFirePageFactory, HangFire.Web" />
+    </httpHandlers>
+  </system.web>
+  <system.webServer>
+    <handlers>
+      <add name="HangFire" path="hangfire.axd" verb="*" type="HangFire.Web.HangFirePageFactory, HangFire.Web" />
+    </handlers>
+  </system.webServer>
+</configuration>
+```
 
 Usage
 -------
