@@ -65,7 +65,7 @@ public class AutofacJobActivator : HangFireJobActivator
 
 And you need to plug in this activator to all of the server instances:
 ```csharp
-_server = new HangFireAspNetServer { JobActivator = new AutofacJobActivator() };
+var server = new HangFireAspNetServer { JobActivator = new AutofacJobActivator() };
 ```
 
 And now you can inject all the needed dependencies through the constructor:
