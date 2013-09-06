@@ -51,7 +51,7 @@ And everything will be fine: the constructor will be called during the Job activ
 
 But how can we pass different dependencies, such as database connections or application services, in our Job classes? Of course, we can use static factories or something like that, but there is a better way, especially if you use IoC Containers (Autofac, Ninject, etc.).
 
-> Beware of using ASP.NET MVC's `DependencyResolver` class in your jobs. It was designed to be used within HTTP-request only, but the **Server** process jobs outside of any request. And such use can lead to different Job activation issues.
+> Beware of using ASP.NET MVC's `DependencyResolver` class in your jobs. It was designed to be used **within HTTP-request only**, but the Server process jobs outside of any request. And such use can lead to different Job activation issues.
 
 To modify the job activation process, you can create a custom class, derive it from the `HangFireJobActivator` class and override the method `ActivateJob`. For example, if you are using Autofac IoC Container, your code will look like this:
 
@@ -88,7 +88,7 @@ public class SomeJob
 
 TODO: MVC DependencyResolver
 
-Defining Parameters
---------------------
+Defining Job Arguments
+-----------------------
 
-In addition to defining the constructors, we also may need to pass the parameters to the Job. 
+In addition to defining the constructors, we also may need to pass the parameters to the Job. We need to be able to define the arguments on the Client side, and use them on the Server side.
