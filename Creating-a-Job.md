@@ -107,6 +107,8 @@ public class SomeJob
 }
 ```
 
+Given arguments are serialized to `String` on the Client side, and deserialized from the `String` on the Server side. HangFire uses `TypeConverter`'s `ConvertToInvariantString` and `ConvertFromInvariantString` to do this conversion. So, each type you use as an argument, must have corresponding `TypeConverter` and ability to convert it's values to and from `String`.
+
 ### Adding new arguments
 
 If you want to add more arguments to your existing Job classes, you need to define their default values first, because there the Job Queue could contain jobs with the old set of parameters. Otherwise the Job will be failed.
