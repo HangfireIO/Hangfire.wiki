@@ -111,4 +111,30 @@ public class SomeJob
 
 ### Adding new arguments
 
+If you want to add more arguments to your existing Job classes, you need to define their default values first, because there the Job Queue could contain jobs with the old set of parameters. Otherwise the Job will be failed.
+
+```csharp
+public class SomeJob
+{
+    public void Perform(int personId, string greeting, string subject = null)
+    {
+        // Some code
+    }
+}
+``` 
+
 ### Removing arguments
+
+If some of the arguments became obsolete, simply remove their corresponding parameters from the `Perform` method and they will be simply ignored.
+
+Disposable Jobs
+----------------
+
+If your job captures some resources or takes disposable objects as dependencies in the constructor, and you want to release them after the job has been completed (succeeded or failed), implement the `IDisposable` interface in your Job class.
+
+```csharp
+public class SomeJob : IDisposable
+{
+    public void Perform() {}
+    public void Dispose() {}
+}
