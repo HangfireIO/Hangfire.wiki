@@ -28,7 +28,7 @@ In the real world usage, the things can be more complicated. Let's start with co
 Defining the Constructor
 ---------------------------
 
-With the default HangFire configuration you can define *default* constructor and place initialization logic into it:
+With the default HangFire configuration you can define *default* constructor and place the initialization logic into it:
 
 ```csharp
 public class SomeJob
@@ -50,6 +50,8 @@ And everything will be fine: the constructor will be called during the Job activ
 > When default or custom activator throws an exception or returns the null value instead of the instance of a Job class, the job will be moved to the Failed Queue. And you could retry to perform it later.
 
 But how can we pass different dependencies, such as database connections or application services, in our Job classes? Of course, we can use static factories or something like that, but there is a better way, especially if you use IoC Containers (Autofac, Ninject, etc.).
+
+> Beware of using ASP.NET MVC's `DependencyResolver` class in your jobs. It was designed to be used within HTTP-request only, but the **Server** process jobs outside of any request. And such use can lead to different Job activation issues.
 
 To modify the job activation process, you can create a custom class, derive it from the `HangFireJobActivator` class and override the method `ActivateJob`. For example, if you are using Autofac IoC Container, your code will look like this:
 
@@ -89,4 +91,4 @@ TODO: MVC DependencyResolver
 Defining Parameters
 --------------------
 
-But wait! How can we pass parameters? 
+In addition to defining the constructors, we also may need to pass the parameters to the Job. 
