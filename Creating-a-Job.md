@@ -94,7 +94,7 @@ Defining Job Arguments
 In addition to defining the constructors, we also may need to pass the parameters to the Job. We need to be able to define the arguments on the Client side, and use them on the Server side. To pass the parameters to the Job, you should pass an anonymous object to the `PerformAsync` method that contains all needed parameter names and their values.
 
 ```csharp
-HangFireClient.PerformAsync<SomeJob>(new { PersonId = 3, Greeting = "Mrs" });
+HangFireClient.PerformAsync<SomeJob>(new { PersonId = 3, Greeting = "Hello, {0}!" });
 ```
 
 To use them in your Job, just add them as `Perform` method parameters with their corresponding names and types. Their order is not important. Argument names are case-insensitive, and before enqueueing the job they are lowercased.
@@ -102,6 +102,13 @@ To use them in your Job, just add them as `Perform` method parameters with their
 ```csharp
 public class SomeJob
 {
-    public void Perform(int personId)
+    public void Perform(string greeting, int personId)
+    {
+       Mail.Send(personId, greeting);
+    }
 }
 ```
+
+### Adding new arguments
+
+### Removing arguments
