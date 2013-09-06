@@ -119,7 +119,7 @@ public class SomeJob
         // Some code
     }
 }
-``` 
+```
 
 ### Removing arguments
 
