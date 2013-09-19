@@ -6,13 +6,13 @@ HangFire persists the arguments to `PerformAsync` to Redis.  I see a lot of peop
 
 ```csharp
 var article = _db.Articles.Single(x => x.Id == id);
-HangFireClient.PerformAsync<SomeJob>(article);
+Perform.Async<SomeJob>(article);
 ```
 
 What you are doing here is serializing the entire Article object.  What if your queue backs up and that article object changes in the meantime?  **Don't save state to HangFire, save simple identifiers**.  Look up the objects once you actually need them in the job.
 
 ```csharp
-HangFireClient.PerformAsync<SomeJob>(new { ArticleId = id });
+Perform.Async<SomeJob>(new { ArticleId = id });
 ```
 
 The arguments you pass to `PerformAsync` **must** be composed of simple JSON datatypes: string, integer, float, boolean, null, array and hash.  The HangFire client API uses `JsonSerializer.Serialize` to send the data to Redis.  The HangFire server pulls that JSON data from Redis and uses `JsonSerializer.Deserialize` to convert the data back into .NET types to pass to your perform method.  Don't pass symbols or complex .Net objects (like EntityFramework entities) as those will not survive the serialize/deserialize round trip correctly.
@@ -24,7 +24,7 @@ The arguments you pass to `PerformAsync` **must** be composed of simple JSON dat
 ```csharp
 public void Perform()
 {
-    var charge = _db.CardCharges.Single(x => x.Id == Args["CardChargeId"]);
+    var charge = _db.CardCharges.Single(x => x.Id == CardChargeId);
     charge.VoidTransaction();
     Emailer.ChargeRefunded(charge).Deliver();
 }
