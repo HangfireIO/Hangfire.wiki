@@ -88,9 +88,9 @@ It also automatically updates your `web.config` file to add following lines of c
 
 ### Dependency injection
 
-Job class is instantinated by an instance of the `HangFireJobActivator` class that is specified for the server. This default implementation uses `Activator.CreateInstance(Type type)` method to create the worker. This is why it does not support the cases in which you define non-default constructor.
+Job class is instantinated by an instance of the `JobActivator` class that is specified for the server. This default implementation uses `Activator.CreateInstance(Type type)` method to create the worker. This is why it does not support the cases in which you define non-default constructor.
 
-However, you should be able to use your model classes in your jobs. Of course, you can use different static factories, but there is a more simple way. You can define custom constructors, and need only to create subclass of `HangFireJobActivator` and override it's `ActivateJob(Type type)` method:
+However, you should be able to use your model classes in your jobs. Of course, you can use different static factories, but there is a more simple way. You can define custom constructors, and need only to create subclass of `JobActivator` and override it's `ActivateJob(Type type)` method:
 
 ```csharp
 public class AutofacJobActivator : JobActivator
