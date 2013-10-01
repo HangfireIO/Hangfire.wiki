@@ -60,7 +60,7 @@ JobStorage.Configure(x =>
 In the file `HangFireConfig.cs` you can change the default server settings:
 
 ```csharp
-_server = new AspNetBackgroundServer
+_server = new AspNetBackgroundJobServer
 {
     ServerName = Environment.MachineName,
     QueueName = "default",
