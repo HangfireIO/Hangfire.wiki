@@ -15,8 +15,8 @@ HangFire uses [Redis](http://redis.io) to organize queues and store it's data.
 * Delayed (not recurring) jobs.
 
 **Prerequisites**
-* .NET Framework >= 4.0
-* Redis >= 2.4
+* .NET Framework &ge; 4.0
+* Redis &ge; 2.4
 
 Installation
 ------------
