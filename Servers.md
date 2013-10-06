@@ -34,11 +34,11 @@ The third case is still unsupported, you should disable the overlapped recycle f
 
 There are two options to complete this task: IIS Application Pool Autostart and Application Initialization Module. The second one initializes application only after the application pool startup, so it does not help in many cases, including Recycling (prove it and write details). So we'll use the Autostart feature.
 
-<Write about autostart>
+*Write about autostart*
 
 ### Ensuring preconditions are satisfied
 
-<Write how to ensure web gardens are turned off and how to disable the overlapped lifecycle feature.>
+*Write how to ensure web gardens are turned off and how to disable the overlapped lifecycle feature.*
 
 HangFire Server outside the ASP.NET Application
 ------------------------------------------------
@@ -48,4 +48,4 @@ As I already stated, you don't have to deploy additional programs and services t
 * Unsupported by HangFire environments: Web Gardens, enabled Overlapped Recycle feature.
 * Single HangFire Server can not handle the load, and you want to scale it.
 
-<Write about it>
+*Write about it*
