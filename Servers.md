@@ -28,17 +28,13 @@ The first case can lead to situation, when HangFire Server will not process enqu
 
 Within the second case, HangFire Server guarantees that no jobs will be lost.
 
-The third case is still unsupported, you should disable the overlapped recycle feature and not to use Web Gardens at all or run HangFire Server out of the process. Learn how to do this from the following sections.
+The third case is fully supported.
 
 ### IIS Application autostart
 
 There are two options to complete this task: IIS Application Pool Autostart and Application Initialization Module. The second one initializes application only after the application pool startup, so it does not help in many cases, including Recycling (prove it and write details). So we'll use the Autostart feature.
 
 *Write about autostart*
-
-### Ensuring preconditions are satisfied
-
-*Write how to ensure web gardens are turned off and how to disable the overlapped lifecycle feature.*
 
 HangFire Server outside the ASP.NET Application
 ------------------------------------------------
