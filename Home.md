@@ -1,14 +1,5 @@
 - [[Getting Started]]
-- Установка
-  - Требования
-    - Shared hosting
-  - Установка Redis на Windows
-    - NuGet Package
-    - Windows Service
-    - Vagrant
-  - Установка HangFire
-    - NuGet
-    - Из исходников
+- [[Installation]]
 - Настройка
   - Подключение к Redis
   - Настройка монитора
