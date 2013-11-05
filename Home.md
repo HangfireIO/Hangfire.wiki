@@ -1,6 +1,49 @@
-HangFire is full-featured background processing framework for ASP.NET applications. It aims to be simple to integrate with any ASP.NET application.
-
-1. [[Getting Started]]
-2. [[Creating a Job]]
-2. [[The Basics]]
-3. [[Best Practices]]
+- Getting Started
+- Установка
+  - Требования
+    - Shared hosting
+  - Установка Redis на Windows
+    - NuGet Package
+    - Windows Service
+    - Vagrant
+  - Установка HangFire
+    - NuGet
+    - Из исходников
+- Настройка
+  - Подключение к Redis
+  - Настройка монитора
+  - Логирование
+  - Troubleshooting
+- Определение заданий
+  - Базовый класс задания
+  - Аргументы
+  - Жизненный цикл
+    - Зависимости и JobActivator (HangFire.ServiceLocator)
+    - IDisposable
+  - Best practices
+    - Идемпотентность
+    - Параллельность
+    - Атомарность
+- Создание заданий
+  - Постановка в очередь
+  - Выполнение с задержкой
+  - JobClient?
+  - Redis connection management
+- Выполнение заданий
+  - Гарантии по выполнению задач
+  - Настройка сервера (MachineName, WorkerCount, Queues, PollInterval)
+  - Виды серверов
+    - ASP.NET application
+    - Console program
+    - Windows Service
+    - TopShelf
+  - Обработка исключений
+  - Автоматический повтор
+- Состояния заданий
+  - Предопределенные состояния
+  - Диаграмма переходов между состояниями
+  - Свои состояния
+- Расширяемость
+  - Клиентские фильтры
+  - Серверные фильтры
+  - Фильтры состояний
