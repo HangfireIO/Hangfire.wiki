@@ -1,0 +1,9 @@
+- Guarantees
+- Server configuration (MachineName, WorkerCount, Queues, PollInterval)
+- Server types
+  - ASP.NET application
+  - Console program
+  - Windows Service
+  - TopShelf
+- Exception handling
+- Automatic retry
