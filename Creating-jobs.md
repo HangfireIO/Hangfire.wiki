@@ -1,0 +1,4 @@
+- Enqueueing jobs
+- Delaying jobs
+- JobClient?
+- Redis connection management
