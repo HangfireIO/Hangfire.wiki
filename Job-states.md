@@ -1,0 +1,5 @@
+- Predefined states 
+  - Enqueued, Processing, etc.
+  - State diagram
+- State machine
+- Custom states
