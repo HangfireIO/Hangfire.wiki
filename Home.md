@@ -1,40 +1,11 @@
 - [[Getting Started]]
 - [[Installation]]
-- Настройка
-  - Подключение к Redis
-  - Настройка монитора
-  - Логирование
-  - Troubleshooting
-- Определение заданий
-  - Базовый класс задания
-  - Аргументы
-  - Жизненный цикл
-    - Зависимости и JobActivator (HangFire.ServiceLocator)
-    - IDisposable
-  - Best practices
-    - Идемпотентность
-    - Параллельность
-    - Атомарность
-- Создание заданий
-  - Постановка в очередь
-  - Выполнение с задержкой
-  - JobClient?
-  - Redis connection management
-- Выполнение заданий
-  - Гарантии по выполнению задач
-  - Настройка сервера (MachineName, WorkerCount, Queues, PollInterval)
-  - Виды серверов
-    - ASP.NET application
-    - Console program
-    - Windows Service
-    - TopShelf
-  - Обработка исключений
-  - Автоматический повтор
-- Состояния заданий
-  - Предопределенные состояния
-  - Диаграмма переходов между состояниями
-  - Свои состояния
-- Расширяемость
-  - Клиентские фильтры
-  - Серверные фильтры
-  - Фильтры состояний
+- [[Redis configuration]]
+- [[Defining jobs]]
+- [[Creating jobs]]
+- [[Performing jobs]]
+- [[Job states]]
+- [[Extensibility]]
+- [[Monitoring]]
+- [[Logging]]
+- [[Troubleshooting]]
