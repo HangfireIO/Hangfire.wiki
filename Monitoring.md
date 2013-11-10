@@ -1,0 +1,5 @@
+- HangFire Monitor
+  - Dashboard
+  - State pages
+  - Job status page
+- Automatic monitoring
