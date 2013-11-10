@@ -2,11 +2,11 @@
 
 - Requirements (.NET &ge; 4.0, Redis Server &ge; 2.4)
 - Redis installation
-  - Development
+  - Development environment
     - NuGet package
     - Windows service
     - Vagrant
-  - Production notes
+  - Production environment notes
 - HangFire installation
   - From NuGet
   - From binaries
