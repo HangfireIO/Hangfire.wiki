@@ -1,0 +1,3 @@
+- Connection configuration
+- Connection usage
+- Redis persistent options
