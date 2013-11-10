@@ -5,5 +5,5 @@
   - IDisposable
 - Best practices
   - Idempotency
-  - Parallelism
+  - Concurrency
   - Atomicity
