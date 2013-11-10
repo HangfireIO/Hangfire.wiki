@@ -1,0 +1,9 @@
+- Base class
+- Arguments
+- Job lifecycle
+  - Dependencies & JobActivator (HangFire.ServiceLocator)
+  - IDisposable
+- Best practices
+  - Idempotency
+  - Parallelism
+  - Atomicity
