@@ -1,0 +1,4 @@
+- Installation issues
+- Redis connection issues
+- MVC integration issues
+- Job issues
