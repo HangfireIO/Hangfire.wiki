@@ -3,6 +3,7 @@
 - [[Getting Started]]
 - [[Installation]]
 - [[Redis configuration]]
+- [[Basics]]
 - [[Defining jobs]]
 - [[Creating jobs]]
 - [[Performing jobs]]
