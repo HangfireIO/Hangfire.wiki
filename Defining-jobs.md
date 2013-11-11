@@ -27,7 +27,7 @@ public class ArgumentJob : BackgroundJob
 }
 ```
 
-Defining the constructor
+Defining a constructor
 -------------------------
 
 ```csharp
