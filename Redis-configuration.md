@@ -15,5 +15,5 @@ RedisFactory.Db = 2; // Redis Db number
 var server = // ...
 ```
 
-- Connection usage
+- Connections usage
 - Redis persistent options
