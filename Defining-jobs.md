@@ -13,8 +13,7 @@ public class MyJob : BackgroundJob
 }
 ```
 
-Specifying arguments
----------------------
+### Specifying arguments
 
 ```csharp
 public class ArgumentJob : BackgroundJob
@@ -27,8 +26,7 @@ public class ArgumentJob : BackgroundJob
 }
 ```
 
-Defining a constructor
--------------------------
+### Defining a constructor
 
 ```csharp
 public class DefaultConstructorJob : BackgroundJob
@@ -43,7 +41,7 @@ public class DefaultConstructorJob : BackgroundJob
 }
 ```
 
-### Dependency injection
+#### Dependency injection
 
 ```csharp
 public class NonDefaultConstructorJob : BackgroundJob
@@ -58,7 +56,7 @@ public class NonDefaultConstructorJob : BackgroundJob
 }
 ```
 
-### Job activator
+#### Job activator
 
 ```csharp
 public class NinjectActivator : JobActivator
@@ -76,8 +74,7 @@ public class NinjectActivator : JobActivator
 var server = new AspNetBackgroundJobServer { Activator = new NinjectActivator() };
 ```
 
-Disposable jobs
-----------------
+### Disposable jobs
 
 ```csharp
 public class DisposableJob : BackgroundJob, IDisposable
