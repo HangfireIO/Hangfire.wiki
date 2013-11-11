@@ -22,7 +22,7 @@ Perform.In<MyJob>(TimeSpan.FromDays(1));
 Perform.In<ArgumentJob>(TimeSpan.FromMonths(6), new { AuthorName = "rabbit", ArticleId = 5 });
 ```
 
-RedisConnections
------------------
+Redis connections usage
+------------------------
 
 Connection pool is being used.
