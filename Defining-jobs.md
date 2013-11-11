@@ -88,6 +88,7 @@ public class DisposableJob : BackgroundJob, IDisposable
     {
         // Will be called after the Perform method invocation
     }
+}
 ```
 
 Best practices
