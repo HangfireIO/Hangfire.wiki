@@ -4,4 +4,5 @@
   - Dashboard
   - State pages
   - Job status page
+  - Servers
 - Automatic monitoring
