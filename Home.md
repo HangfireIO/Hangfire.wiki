@@ -3,6 +3,7 @@
 - [[Getting Started]]
 - [[Installation]]
 - [[Redis configuration]]
+- [[IIS configuration]]
 - [[Defining jobs]]
 - [[Creating jobs]]
 - [[Performing jobs]]
