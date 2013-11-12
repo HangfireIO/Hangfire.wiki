@@ -11,3 +11,4 @@
   - TopShelf
 - Exception handling
 - Automatic retry
+- Timed out jobs handling
