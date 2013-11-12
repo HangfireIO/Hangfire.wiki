@@ -4,6 +4,8 @@
 - Server configuration (MachineName, WorkerCount, Queues, PollInterval)
 - Server types
   - ASP.NET application
+    - Idle timeout
+    - AppPool autostart
   - Console program
   - Windows Service
   - TopShelf
