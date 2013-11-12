@@ -26,7 +26,7 @@ public class ArgumentJob : BackgroundJob
 }
 ```
 
-### Defining a constructor
+### Defining constructor
 
 ```csharp
 public class DefaultConstructorJob : BackgroundJob
