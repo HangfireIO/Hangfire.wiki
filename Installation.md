@@ -9,4 +9,6 @@
   - Production environment notes
 - HangFire installation
   - From NuGet
+    - AspNet package
+    - Core package
   - From binaries
