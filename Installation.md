@@ -8,6 +8,8 @@
     - Vagrant
   - Production environment notes
 - HangFire installation
+  - Dependencies
+  - Structure
   - From NuGet
     - AspNet package
     - Core package
