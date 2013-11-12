@@ -7,6 +7,7 @@
     - Windows service
     - Vagrant
   - Production environment notes
+    - Shared hosting
 - HangFire installation
   - Dependencies
   - Structure
