@@ -13,7 +13,7 @@ public class EmailJob : BackgroundJob
 }
 ```
 
-1. **Don't modify your existing job classes:** your storage can still contain jobs in the old format.
+1. **Don't modify your existing job classes and don't remove them:** your storage can still contain jobs in the old format.
 2. Create a new class or use existing one, for example, `EmailService`. If you don't use custom `JobActivator`, ensure that your new class contains default constructor.
 3. Create new method, for example, `SendMessage` and add all the properties as arguments of this method (see below).
 4. Start to use new Client API.
