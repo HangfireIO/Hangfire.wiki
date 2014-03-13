@@ -30,3 +30,15 @@ public class EmailService
     }
 }
 ```
+
+or
+
+```csharp
+public static class EmailService
+{
+    public static void SendMessage(string message, int userId)
+    {
+        /* Implementation goes here */
+    }
+}
+```
