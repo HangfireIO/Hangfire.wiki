@@ -31,7 +31,7 @@ public class EmailService
 }
 ```
 
-or
+or static method:
 
 ```csharp
 public static class EmailService
