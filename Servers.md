@@ -41,7 +41,6 @@ HangFire Server outside the ASP.NET Application
 
 As I already stated, you don't have to deploy additional programs and services to do the background processing. But there are some cases you want to do it:
 
-* Unsupported by HangFire environments: Web Gardens, enabled Overlapped Recycle feature.
 * Single HangFire Server can not handle the load, and you want to scale it.
 
 *Write about it*
