@@ -1,0 +1,6 @@
+![Dashboard](https://raw.githubusercontent.com/odinserj/HangFire/master/content/dashboard.png)
+![Succeeded job](https://raw.githubusercontent.com/odinserj/HangFire/master/content/succeeded-job.png)
+![Failed job](https://raw.githubusercontent.com/odinserj/HangFire/master/content/failed-job.png)
+![Failed jobs](https://raw.githubusercontent.com/odinserj/HangFire/master/content/failed-jobs.png)
+![Queues](https://raw.githubusercontent.com/odinserj/HangFire/master/content/queues.png)
+![Performing jobs](https://raw.githubusercontent.com/odinserj/HangFire/master/content/processing-jobs.png)
