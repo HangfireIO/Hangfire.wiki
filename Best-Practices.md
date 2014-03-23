@@ -1,5 +1,9 @@
 HangFire uses some techiques that have influence on implementation of background job methods. To provide the best experience, you should consider these techiques while implementing your jobs.
 
+### HttpContext
+
+HangFire jobs are performing outside of the context. They can be even performed outside of your ASP.NET application, so `HttpContext.Current` **is not available**.
+
 ### Passing arguments
 
 Method call arguments are being serialized on a client into a string using the `TypeConverter.ConvertToInvariantString` method and deserialized back on a server using the `TypeConverter.ConvertFromInvariantString` method. Type converter supports serialization of almost all standard types (numbers, strings, dates, etc.), however if you want to serialize your own classes, you should provide the [custom type converter](http://msdn.microsoft.com/en-us/library/ayybcxe5.aspx).
