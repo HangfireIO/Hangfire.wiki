@@ -1,5 +1,6 @@
-* [ ] Make changes in the repository that needs to be released.
-* [ ] Update release notes in `HangFire.nuspec`.
-* [ ] Change version number in `build\HangFire.versions.targets`, run `build UpdateVersion` and commit changes.
-* [ ] Build the project using `build` and upload NuGet packages on build success.
-* [ ] Prepare GitHub release.
+1. Make changes in the repository that needs to be released.
+2. Update release notes in `HangFire.nuspec`.
+3. Change version number in `build\HangFire.versions.targets`, run `build UpdateVersion` and commit changes.
+4. Build the project using `build` and upload NuGet packages on build success.
+5. Prepare GitHub release.
+6. Congratulations!
