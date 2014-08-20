@@ -4,5 +4,6 @@
 4. Change version number in `build\HangFire.versions.targets`, run `build UpdateVersion` and commit changes.
 5. Build the project using `build-ci` and upload NuGet packages on build success.
 6. Prepare GitHub release.
-7. Tweet it.
-8. Congratulations!
+7. Close the milestone.
+8. Tweet it.
+9. Congratulations!
