@@ -4,9 +4,9 @@
 * [Documentation](http://docs.hangfire.io)
 * [Forum](http://discuss.hangfire.io)
 * [NuGet Packages](https://www.nuget.org/packages?q=hangfire)
-* [Development](https://github.com/odinserj/HangFire)
-* [Issues](https://github.com/odinserj/HangFire/issues)
-* [Release Notes](https://github.com/odinserj/HangFire/releases)
+* [Development](https://github.com/HangfireIO/Hangfire)
+* [Issues](https://github.com/HangfireIO/Hangfire/issues)
+* [Release Notes](https://github.com/HangfireIO/Hangfire/releases)
 
 ### Tutorials
 
@@ -15,5 +15,5 @@
 
 ### Samples
 
-* [HangFire.Mailer](https://github.com/odinserj/HangFire.Mailer) – sending mail from background using [Postal](http://aboutcode.net/postal/) and HangFire
-* [HangFire.Highlighter](https://github.com/odinserj/HangFire.Highlighter) – true asynchrony from user perspective using HangFire and [SignalR](http://signalr.net)
+* [Hangfire.Mailer](https://github.com/odinserj/HangFire.Mailer) – sending mail from background using [Postal](http://aboutcode.net/postal/) and Hangfire
+* [Hangfire.Highlighter](https://github.com/odinserj/HangFire.Highlighter) – true asynchrony from user perspective using Hangfire and [SignalR](http://signalr.net)
