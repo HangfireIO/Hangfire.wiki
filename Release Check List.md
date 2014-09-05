@@ -9,4 +9,4 @@
 9. Tweet it.
 10. Congratulations!
 
-Before making production release, build prerelease package versions first and make sure they working fine with every other dependent package.
+**Before making production release, build prerelease package versions first and make sure they working fine with every other dependent package.**
