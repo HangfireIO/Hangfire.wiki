@@ -6,7 +6,7 @@ IIS has many ways to kill all threads of your ASP.NET application:
 * Initiated by hosting environment
 * Stop/recycle by user
 
-You can delay the application shutdown using the `HostingEnvironment.RegisterObject` method, but the there is shutdown timeout.
+You can delay the application shutdown using the `HostingEnvironment.RegisterObject` method, but there is the shutdown timeout.
 
 **Worker process termination reasons**
 * User-initiated process termination
