@@ -3,7 +3,7 @@ How to contribute
 
 > This page is not ready yet.
 
-Please read the following guidelines before contributing to Hangfire. 
+Please read the following guidelines before contributing to Hangfire.
 
 Got a Question or Problem?
 ---------------------------
@@ -33,6 +33,7 @@ Want a Feature?
 You can request a new feature by creating a topic on [Hangfire Forums](http://discuss.hangfire.io/). Before requesting a feature consider the following:
 
 * Hangfire has many extensibility points, it is possible you can implement your feature today without modifying the core logic.
+* Think broadly – is there any value for other users? Features related just to your project infrastructure will unlikely be accepted.
 * Stability is important. Hangfire follows the SemVer specification, and features with breaking changes will unlikely be accepted.
 
 Submitting a Pull Request
