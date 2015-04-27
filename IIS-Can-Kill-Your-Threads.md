@@ -19,6 +19,6 @@ You can delay the application shutdown using the `HostingEnvironment.RegisterObj
 * Regular time interval (default 1740 minutes)
 * Request limit (turned off by default)
 * Specific times (turned off by default)
-* Virtual memory limit (turned off bu default)
+* Virtual memory limit (turned off by default)
 * Change in the global.asax
 * Bin/App_Browsers/App_Code/App_GlobalResources directory changes (re-deployments, etc.)
