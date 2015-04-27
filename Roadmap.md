@@ -4,7 +4,8 @@ Roadmap 1.x
 --------
 
 * Think about job details page extensibility (for continuations, batched jobs and messages).
-* Support ASP.NET vNext.
+* Support ASP.NET 5 (at least full .NET).
+* Support .NET Core CLR.
 * Allow to plug in user `IServerComponent` implementations.
 * One database for multiple applications using different schemas (community driven).
 * Lifetime scope for background jobs and IoC containers.
