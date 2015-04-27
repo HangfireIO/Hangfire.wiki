@@ -1,0 +1,58 @@
+How to contribute
+==================
+
+> This page is not ready yet.
+
+Please read the following guidelines before contributing to Hangfire. 
+
+Got a Question or Problem?
+---------------------------
+
+If you have questions about how to use Hangfire, please read the [Hangfire Documentation](http://docs.hangfire.io/en/latest/) or ask a question on [Stack Overflow](http://stackoverflow.com/questions/tagged/json.net). Very often question relate to many technologies at a time, so mark your question with `hangfire` tag and other related technologies.
+
+GitHub issues are **only** for reporting bugs and tracking approved workitems.
+
+Found an Issue?
+----------------
+
+If you find a bug in the source code or a mistake in the documentation, you can help by submitting an issue to the [GitHub Repository](https://github.com/HangfireIO/Hangfire). Even better you can submit a Pull Request with a fix.
+
+When submitting an issue please include the following information:
+
+* A description of the issue
+* Storage you use – Hangfire.SqlServer, Hangfire.PostgreSql, etc.
+* Your Hangfire version
+* The exception message and stacktrace if an error was thrown
+* If possible, please include code that reproduces the issue. DropBox or GitHub's Gist can be used to share large code samples, or you could submit a pull request with the issue reproduced in a new test.
+
+The more information you include about the issue, the more likely it is to be fixed!
+
+Want a Feature?
+----------------
+
+You can request a new feature by creating a topic on [Hangfire Forums](http://discuss.hangfire.io/). Before requesting a feature consider the following:
+
+* Hangfire has many extensibility points, it is possible you can implement your feature today without modifying the core logic.
+* Stability is important. Hangfire follows the SemVer specification, and features with breaking changes will unlikely be accepted.
+
+Submitting a Pull Request
+--------------------------
+
+When submitting a pull request to the GitHub Repository make sure to do the following:
+
+* Check that new and updated code follows Hangfire's existing code formatting and naming standard
+* Run Hangfire's unit tests to ensure no existing functionality has been affected
+* Write new unit tests to test your changes. All features and fixed bugs must have tests to verify they work
+
+Read [GitHub Help](https://help.github.com/articles/using-pull-requests) for more details about creating pull requests.
+
+Contributor License Agreement
+------------------------------
+
+By contributing your code to Hangfire you grant Sergey Odinokov a non-exclusive, irrevocable, worldwide, royalty-free, sublicenseable, transferable license under all of Your relevant intellectual property rights (including copyright, patent, and any other rights), to use, copy, prepare derivative works of, distribute and publicly perform and display the Contributions on any licensing terms, including without limitation: (a) open source licenses like the MIT license; and (b) binary, proprietary, or commercial licenses. Except for the licenses granted herein, You reserve all right, title, and interest in and to the Contribution.
+
+You confirm that you are able to grant us these rights. You represent that You are legally entitled to grant the above license. If Your employer has rights to intellectual property that You create, You represent that You have received permission to make the Contributions on behalf of that employer, or that Your employer has waived such rights for the Contributions.
+
+You represent that the Contributions are Your original works of authorship, and to Your knowledge, no other person claims, or has the right to claim, any right in any invention or patent related to the Contributions. You also represent that You are not legally obligated, whether by entering into an agreement or otherwise, in any way that conflicts with the terms of this license.
+
+Sergey Odinokov acknowledges that, except as explicitly described in this Agreement, any Contribution which you provide is on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
