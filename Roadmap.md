@@ -14,6 +14,8 @@ Roadmap 1.x
 * update dependencies.
 * improve batch creation & processing time.
 * increase duration precision.
+* Remote MSMQ queues
+* Use last heartbeat to decrease problems with invisibility timeout.
 
 Roadmap 2.x
 ------------
