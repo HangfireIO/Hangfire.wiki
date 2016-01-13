@@ -1,30 +1,28 @@
-> This page is not ready yet
+### Hangfire 1.x
 
-Roadmap 1.x
---------
+* Increase performance of recurring jobs
+* Increase performance of delayed jobs
+* Built-in support for ASP.NET 5
+* Support for .NET Core platform
+* Capture Console.Write from background jobs
+* More flexibility for recurring jobs
+* Add functional tests for each storage
 
-* Think about job details page extensibility (for continuations, batched jobs and messages).
-* Support ASP.NET 5 (at least full .NET).
-* Support .NET Core CLR.
-* Allow to plug in user `IServerComponent` implementations.
-* One database for multiple applications using different schemas (community driven).
-* Lifetime scope for background jobs and IoC containers.
-* Help for newcomers in dashboard.
-* Messages, run command line.
-* update dependencies.
-* improve batch creation & processing time.
-* increase duration precision.
-* Remote MSMQ queues
-* Use last heartbeat to decrease problems with invisibility timeout.
+### Hangfire 2.0
 
-Roadmap 2.x
-------------
+* Asynchronous processing for background jobs and processes
+* Support for async storage methods
+* Allow to use results of a parent job in continuations
 
-* `async` job methods support.
-* Late argument binding (ability to use parent job result for continuations).
-* limit connection scope.
+### Hangfire Pro
 
-### Package changes
+* SSL support for Redis Storage
+* Redis Sentinel support for High Availability needs
+* Increased throughput when using multiple queues, by using “wakeup” queues
+* Redis Cluster support for load-balancing (if possible)
+* Full API documentation together with Hangfire packages
 
-Hangfire.Core → Hangfire. Many people think that Hangfire is the base package and add it as an unnecessary dependency.
-Hangfire → Hangfire.AspNet, but what with SQL Server? This package is intended for quick start case. Maybe Hangfire.QuickStart or Hangfire.GettingStarted or Hangfire.Starter?
+### Documentation
+
+* Full API documentation for each version
+* Better User’s Guide with more topics and examples
