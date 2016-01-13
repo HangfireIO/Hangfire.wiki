@@ -7,6 +7,7 @@
 * Capture Console.Write from background jobs
 * More flexibility for recurring jobs
 * Add functional tests for each storage
+* Display custom processes in dashboard
 
 ### Hangfire 2.0
 
