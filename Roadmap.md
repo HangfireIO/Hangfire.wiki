@@ -8,6 +8,7 @@
 * More flexibility for recurring jobs
 * Add functional tests for each storage
 * Display custom processes in dashboard
+* Separate schedule for delayed jobs
 
 ### Hangfire 2.0
 
